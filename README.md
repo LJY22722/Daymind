@@ -1,4 +1,4 @@
-![Daymind 桌面个人助手 · 把待办排进日历，把任务交给助手](images/daymind.svg)
+![Daymind 桌面个人助手 · 把待办排进日历，把任务交给助手](images/daymind.png)
 
 <p align="center">
   <a href="#下载桌面版"><strong>下载桌面版</strong></a>　 · 　<a href="Mac.md">Mac 指南</a>　 · 　<a href="Windows.md">Windows 说明书</a>　 · 　<a href="CHANGELOG.md">更新记录</a>　 · 　<a href="PRIVACY.md">数据与权限</a>
