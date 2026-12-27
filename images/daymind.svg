@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 318" width="1200" height="318" role="img" aria-labelledby="title desc">
+<title id="title">Daymind · 桌面个人助手</title><desc id="desc">日程、待办与智能体协作。示例安排为试投屏、校园读书会和整理讨论笔记。</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#0d2823"/><stop offset="1" stop-color="#17473b"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#9ae082" stop-opacity=".18"/><stop offset="1" stop-color="#9ae082" stop-opacity="0"/></radialGradient>
+<clipPath id="edges"><rect width="1200" height="318" rx="25"/></clipPath>
+</defs>
+<g clip-path="url(#edges)" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">
+<rect width="1200" height="318" fill="url(#bg)"/>
+<circle cx="960" cy="120" r="405" fill="url(#glow)"/>
+<g transform="rotate(-24 918 144)" stroke="#a6dbbb" opacity=".18" fill="none"><ellipse cx="918" cy="144" rx="522" ry="195"/><ellipse cx="918" cy="144" rx="455" ry="158"/><ellipse cx="918" cy="144" rx="385" ry="121"/></g>
+<g transform="translate(104 111) rotate(-32)" fill="#c4f269"><circle r="34"/><ellipse rx="54" ry="13" stroke="#0e2a24" stroke-width="9" fill="none"/><ellipse rx="54" ry="13" stroke="#c4f269" stroke-width="5" fill="none"/><path d="M-35 -1H35V-13H-32Z" fill="#c4f269"/></g>
+<text x="166" y="140" font-size="83" letter-spacing="-4" font-weight="700" fill="#f4fbf5">Daymind</text>
+<text x="64" y="203" font-size="32" font-weight="500" fill="#ecf8eb">把待办排进日历，把任务交给助手。</text>
+<text x="66" y="261" font-size="18" font-weight="600" letter-spacing="2" fill="#b7d4c3">macOS　 /　 Windows</text>
+<g transform="translate(701 41)">
+<path d="M86 32V204" stroke="#9fc3ac" stroke-width="2" stroke-dasharray="4 6"/>
+<g fill="#d5e7dc" font-size="20" font-weight="500"><text y="40">15:20</text><text y="126">15:30</text><text y="211">16:00</text></g>
+<g fill="#173c32" stroke="#bfe77d" stroke-width="3"><circle cx="86" cy="33" r="7"/><circle cx="86" cy="119" r="7" fill="#c4f269"/><circle cx="86" cy="204" r="7"/></g>
+<rect x="112" width="277" height="64" rx="16" fill="#305a4c"/>
+<rect x="112" y="79" width="320" height="78" rx="17" fill="#c4f269"/>
+<rect x="112" y="172" width="300" height="64" rx="16" fill="#305a4c"/>
+<g font-size="23" fill="#f1fbf5"><text x="137" y="40">提前试投屏</text><text x="137" y="212">整理讨论笔记</text></g>
+<text x="137" y="127" font-size="27" fill="#123429" font-weight="700">校园读书会</text>
+<text x="335" y="126" font-size="19" fill="#2e5139">30 分钟</text>
+<path d="M344 31l6 6 12-13" stroke="#c4f269" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g></g></svg>
