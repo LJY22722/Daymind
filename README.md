@@ -25,7 +25,7 @@ Daymind 把**待办、日历、个人知识和智能体协作**放在同一个�
 **02　交给 Codex 核对**  
 接入 Codex 后，在对话里点名委派。比如有 10 条报名记录，教室里只有 6 把椅子，还得搬几把？
 
-![Mac 实机截图，Codex 找到两条重复报名，确认八人参加，还需两把椅子](images/assistant.jpg)
+[![Mac 实机截图，Codex 找到两条重复报名，确认八人参加，还需两把椅子](images/assistant-preview.jpg)](images/assistant.jpg)
 
 **03　在命令行里查日程**  
 开启双向连接，在 Codex 配好 Daymind 的 MCP 服务，再试试下面这句话。
